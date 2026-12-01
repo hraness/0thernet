@@ -23,4 +23,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the marked current-product list
-        uses: hraness/product-skills/actions/check-profile@3236d9708fbbf4c2e5ee00e9263647c8ee72d527 # recognizes OH
+        uses: hraness/product-skills/actions/check-profile@cd69903e560dd11c51727796035df8e0a9a09fa4 # v0.1.145: accepts OH on ohputer.com and oh.computer
