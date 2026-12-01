@@ -3,7 +3,7 @@ I’m building [Hraness](https://hraness.com), a software studio.
 <!-- hraness-products:start -->
 
 - [DAWN](https://dawnav.com): Piano roll studio.
-- [OHputer](https://oh.computer): Run a swarm of coding agents across your own machines.
+- [OHputer](https://ohputer.com): Run a swarm of coding agents across your own machines.
 - [Sponge](https://sponge.computer): Save web articles and PDFs for later.
 - [Yaptake](https://yaptake.com): Edit video by transcript on your Mac.
 - [Textmock](https://textmock.com): iMessage mockups.
