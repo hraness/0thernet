@@ -23,4 +23,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the marked current-product list
-        uses: vaportown/product-skills/actions/check-profile@b6fdfa4c5cb8813691467e2d2fcbb93374107b3d # retires Sponge from active products
+        uses: vaportown/product-skills/actions/check-profile@8e92bb003f51e73f61d956d016ce46b500549750 # retires OH and admits the renamed profile repositories
