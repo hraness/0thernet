@@ -35,7 +35,7 @@ jobs:
       contents: read
       checks: read
     steps:
-      - uses: vaportown/product-skills/actions/sync-profile@8e92bb003f51e73f61d956d016ce46b500549750 # retires OH and admits the renamed profile repositories
+      - uses: vaportown/product-skills/actions/sync-profile@b884c3e1957aa78d14b20dc2bc0342748df4220b # retires OH and admits the renamed profile repositories
         with:
           mode: ${{ github.event_name == 'workflow_run' && 'deliver' || 'refresh' }}
           check-workflow: check.yml
