@@ -3,8 +3,8 @@ I’m building [Hraness](https://hraness.com), a software studio.
 <!-- hraness-products:start -->
 
 - [DAWN](https://dawnav.com): Piano roll studio.
-- [Yaptake](https://yaptake.com): Edit video by transcript on your Mac.
-- [Textmock](https://textmock.com): iMessage mockups.
+- [VaporCut](https://vaporcut.com): Edit video like text, offline on your Mac.
+- [Textmock](https://textmock.com): Text and social mockups.
 - [yiii](https://yiii.io): Learn languages faster (ZH + ES).
 - [aicharts](https://aicharts.io): Compare coding models by Terminal-Bench score and cost per task.
 
